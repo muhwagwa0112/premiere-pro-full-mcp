@@ -214,5 +214,7 @@ automatically.
 
 ## License
 
-MIT. The official `adobe-premiere-pro-mcp` (MIT) tool-name list is used as a
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+[MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`). The official `adobe-premiere-pro-mcp` (MIT) tool-name list is used as a
 compatibility floor; implementations are original and local-first.
